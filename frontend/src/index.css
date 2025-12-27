@@ -1,0 +1,15 @@
+*{
+  align-items: center;
+  justify-content: center;
+}
+body{
+  background-color: black !important;
+  color:aliceblue;
+  margin:0;
+  padding: 0;
+  align-items: center;
+  justify-content: center;
+  display: flex;
+  flex-direction: column;
+  position:relative;
+}
